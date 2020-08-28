@@ -29,6 +29,10 @@ In GSoC 2019, Augmented Reality support added in MapMint4ME. Under Augmented Rea
 
 ### Updates in MapMint4ME during GSoC 2020:
 
+Augmented Reality support extended in MapMint4ME. Following three different features were added to the MapMint4ME using Google ARCore. The added features are as follows:
 
+<img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/MapMInt4ME_logo.jpg" width="50" height="50">
+
+AR Simulation : A simulation is an approximate imitation of the operation of a process or system. Augmented Reality simulation serve purpose of 
 
 
