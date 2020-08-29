@@ -52,7 +52,7 @@ Augmented Reality support extended in MapMint4ME. Following three different feat
 
 
 ### Future Opportunities:
-There are endless possibilities what we can do with [Augmented Reality ](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. At present AR Scale + Export & AR Simulation both are different modules,but if both of them can be merged so that we can use Ar Scale + Export module to take measurements and visualise object of that particular size using AR Simulation. Also in GPS Satellite module if we add module to visualise those tracked satellites in an animation
+There are endless possibilities what we can do with [Augmented Reality ](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. At present AR Scale + Export & AR Simulation both are different modules,but if both of them can be merged so that we can use Ar Scale + Export module to take measurements and visualise object of that particular size using AR Simulation. Also in GPS Satellite module if we add module to visualise those tracked satellites in an animation.
 
 ### Working and Examples:
 A tutorial on how to use added functionalities and detailed stepwise working of the background of the MapMint4ME can be seen in the following link. [Example](https://github.com/aditis1204/MapMint4ME/wiki/Example-of-AR-support-on-MapMint4ME) 
