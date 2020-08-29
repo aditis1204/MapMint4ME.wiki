@@ -35,4 +35,5 @@ Augmented Reality support extended in MapMint4ME. Following three different feat
 
 * **AR Simulation** : A simulation is an approximate imitation of the operation of a process or system. Augmented Reality simulation serve purpose of experimentation and usability evaluation. In this module, user can placed any 3D object in real world scene virtually. User can virtually able to adjust object's position and adjust its size according to its need. Simulation 3D object module also involves accelerating which involves mainly left, right and forward direction movements. this 3D object in real world domain. Added functionality for rotating this 3D object. 
 
+* **AR Area**: Measuring real world things with the help of augmented reality is objective of this task. Added module for 
 
