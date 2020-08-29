@@ -59,3 +59,16 @@ A tutorial on how to use added functionalities and detailed stepwise working of 
 ### Link to Repository: [MapMint4ME](https://github.com/aditis1204/MapMint4ME)
 
 ### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Enhancing_ARScale_and_CloudAnchor_support_to_the_MapMint4ME_Android_Application)
+
+### Final APK: 
+
+### Other repositories:
+* [https://github.com/aditis1204/AR_Measure](https://github.com/aditis1204/AR_Measure)
+* [https://github.com/aditis1204/ARSimulator](https://github.com/aditis1204/ARSimulator)
+* [https://github.com/aditis1204/GPS_Satellite_tracker](https://github.com/aditis1204/GPS_Satellite_tracker)
+
+### Other Important Links:
+[GitHub Wiki page](https://github.com/aditis1204/MapMint4ME/wiki/Final-Report:-GSoC-2020)
+
+[Google Drive Folder with Videos & images](https://drive.google.com/drive/folders/14iUgn41pvh6cJZ7EM64hgAz9oDezlve1?usp=sharing)
+
