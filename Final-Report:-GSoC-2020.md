@@ -37,11 +37,16 @@ Augmented Reality support extended in MapMint4ME. Following three different feat
 
 * **AR Area**: Measuring real world things with the help of augmented reality is objective of this task. User can able to measure length, width and height for multiple objects and save all those measurements in text format. Later after taking all measurements user can export those option and easily able to save in google drive or internally as text file.
 
-* **GPS Satellite Module**: As MapMint4ME works without internet also, So for offline data collection GPS Coordinate plays an important role. Apart from GPS Coordinates, GPS Satellite information is also necessary. GPS Satellite information module provides following information for each detected satellite using [GpsSatellite Class](https://developer.android.com/reference/android/location/GpsSatellite) in Android.  
+* **GPS Satellite Module**: As MapMint4ME works without internet also, So for offline data collection GPS Coordinate plays an important role. Apart from GPS Coordinates, GPS Satellite information is also necessary. GPS Satellite information module provides following information for each detected satellite using [GpsSatellite Class](https://developer.android.com/reference/android/location/GpsSatellite) in Android.   
+
       1) PRN No  : Psuedo Random No for satellite
+
       2) SNR : Signal to noise ratio for satellite
+
       3) Azimuth: Azimuth angle for satellite
+
       4) Elevation : Elevation angle for satllite
+
       5) UsedInFix: Boolean value representing if satellite used to fix location or not
 
      This module also shows how many satellite detected and out of which how many actually used to fix GPS Coordinates. 
