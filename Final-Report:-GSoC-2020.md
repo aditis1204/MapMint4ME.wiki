@@ -43,6 +43,7 @@ Augmented Reality support extended in MapMint4ME. Following three different feat
  3) Azimuth: Azimuth angle for satellite
  4) Elevation : Elevation angle for satllite
  5) UsedInFix: Boolean value representing if satellite used to fix location or not
+
 This module also shows how many satellite detected and out of which how many actually used to fix GPS Coordinates. 
 
  
