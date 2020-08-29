@@ -7,4 +7,5 @@ There are 3 new functionalities added to MapMint4ME following is an example:
 Here is a video link tutorial of using [AR Simulation](https://drive.google.com/file/d/14o8er6KfoEMjiESLgwKHH4spuPyHKP7T/view?usp=sharing)
 ### AR Scale + Export Video Link:
 Here is a video link tutorial of using [AR Scale + Export](https://drive.google.com/file/d/14oBaIaQVybOM9qFYHgty3Gg9DVMNmQGt/view?usp=sharing)
-### GPS Satellite Information Module:
+### GPS Satellite Module:
+Here is a video link tutorial of using [GPS Satellite](https://drive.google.com/file/d/15BBUGsYZjFpI5qf6gPJ69LXqYJrCUhNO/view?usp=sharing)
