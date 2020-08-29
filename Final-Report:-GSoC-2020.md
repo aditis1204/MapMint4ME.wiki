@@ -54,4 +54,4 @@ Augmented Reality support extended in MapMint4ME. Following three different feat
 There are endless possibilities what we can do with [Augmented Reality ](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. Also in Satellite information module if we can able to visualise those satellites 
 
 ### Working and Examples:
-A tutorial on how to use added functionalities and detailed stepwise working of the background of the MapMint4ME can be seen in the following link  
+A tutorial on how to use added functionalities and detailed stepwise working of the background of the MapMint4ME can be seen in the following link. [Example](https://github.com/aditis1204/MapMint4ME/wiki/Example-of-AR-support-on-MapMint4ME) 
