@@ -55,3 +55,7 @@ There are endless possibilities what we can do with [Augmented Reality ](https:/
 
 ### Working and Examples:
 A tutorial on how to use added functionalities and detailed stepwise working of the background of the MapMint4ME can be seen in the following link. [Example](https://github.com/aditis1204/MapMint4ME/wiki/Example-of-AR-support-on-MapMint4ME) 
+
+### Link to Repository: [MapMint4ME](https://github.com/aditis1204/MapMint4ME)
+
+### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Enhancing_ARScale_and_CloudAnchor_support_to_the_MapMint4ME_Android_Application)
