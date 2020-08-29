@@ -31,9 +31,19 @@ In GSoC 2019, Augmented Reality support added in MapMint4ME. Under Augmented Rea
 
 Augmented Reality support extended in MapMint4ME. Following three different features were added to the MapMint4ME using Google ARCore. The added features are as follows:
 
-<img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/MapMInt4ME_logo.jpg" width="50" height="50">
+<img src="https://github.com/aditis1204/MapMint4ME/blob/ARArea/examples/Final%20(1).jpg" width="800" height="600">
 
 * **AR Simulation** : A simulation is an approximate imitation of the operation of a process or system. Augmented Reality simulation serve purpose of experimentation and usability evaluation. In this module, user can placed any 3D object in real world scene virtually. User can virtually able to adjust object's position and adjust its size according to its need. Simulation 3D object module also involves accelerating which involves mainly left, right and forward direction movements. this 3D object in real world domain. Added functionality for rotating this 3D object. 
 
-* **AR Area**: Measuring real world things with the help of augmented reality is objective of this task. Added module for 
+* **AR Area**: Measuring real world things with the help of augmented reality is objective of this task. User can able to measure length, width and height for multiple objects and save all those measurements in text format. Later after taking all measurements user can export those option and easily able to save in google drive or internally as text file.
+
+* **Satellite Information**: As MapMint4ME works without internet also, So for offline data collection GPS Coordinate playes important role. Apart from GPS Coordinated GPS Satellite information is also necessary. GPS Satellite information module involve following information for each detected satellite:
+ 1) PRN No  : Psuedo Random No for satellite
+ 2) SNR : Signal to noise ratio for satellite
+ 3) Azimuth: Azimuth angle for satellite
+ 4) Elevation : Elevation angle for satllite
+ 5) UsedInFix: Boolean value representing if satellite used to fix location or not
+This module also shows how many satellite detected and out of which how many actually used to fix GPS Coordinates. 
+
+ 
 
