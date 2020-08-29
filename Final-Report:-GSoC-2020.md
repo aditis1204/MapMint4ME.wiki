@@ -48,7 +48,8 @@ Augmented Reality support extended in MapMint4ME. Following three different feat
 
       5) UsedInFix: Boolean value representing if satellite used to fix location or not
 
-     This module also shows how many satellite detected and out of which how many actually used to fix GPS Coordinates. 
+     This module also shows how many satellites are detected, and out of which how many actually are used to fix GPS Coordinates. All the above information about the satellites is real time and changes dynamically.
+
 
 ### Future Opportunities:
 There are endless possibilities what we can do with [Augmented Reality ](https://experiments.withgoogle.com/collection/ar). Adding more Augmented Reality support based on requirements can improve field data collection surely. Also in Satellite information module if we can able to visualise those satellites 
@@ -60,8 +61,7 @@ A tutorial on how to use added functionalities and detailed stepwise working of 
 
 ### Link to Project's OSGeo Wiki-page: [Wiki-Page Link](https://wiki.osgeo.org/wiki/Enhancing_ARScale_and_CloudAnchor_support_to_the_MapMint4ME_Android_Application)
 
-### Final APK: 
-
+### [Final APK](https://drive.google.com/file/d/1pIRISB3oFLsxAGVuhZHT6x_53eGrckj1/view?usp=sharing)
 ### Other repositories:
 * [https://github.com/aditis1204/AR_Measure](https://github.com/aditis1204/AR_Measure)
 * [https://github.com/aditis1204/ARSimulator](https://github.com/aditis1204/ARSimulator)
