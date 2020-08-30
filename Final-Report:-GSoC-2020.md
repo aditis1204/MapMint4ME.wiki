@@ -55,7 +55,7 @@ There are endless possibilities what we can do with [Augmented Reality ](https:/
 
 ### Working and Examples:
 
-A sample implementation about how to use added functionalities in MapMin4ME [[Example](https://github.com/aditis1204/MapMint4ME/wiki/Example-of-Enhancing-AR-Support-for-MapMint4ME-and-adding-GPS-Satellite-Tracking)]
+Implementation video about how to use added functionalities in MapMin4ME [[Example](https://github.com/aditis1204/MapMint4ME/wiki/Example-of-Enhancing-AR-Support-for-MapMint4ME-and-adding-GPS-Satellite-Tracking)]
 
 ### Link to Repository: [MapMint4ME](https://github.com/aditis1204/MapMint4ME)
 
